@@ -1,0 +1,60 @@
+{
+  "datasetVersion": "hangzhou-reference-points-v1",
+  "license": "ODbL-1.0",
+  "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "attribution": "© OpenStreetMap contributors",
+  "attributionUrl": "https://www.openstreetmap.org/copyright",
+  "scope": "OSM-derived hangzhou representative coordinates from existing Places records",
+  "records": [
+    {
+      "placeId": "30000000-0000-4000-8000-000000000011",
+      "slug": "west-lake",
+      "latitude": 30.2459837,
+      "longitude": 120.1431317,
+      "crs": "WGS84",
+      "source": "https://www.openstreetmap.org/relation/2308774",
+      "sourceVersion": null,
+      "pointDerivation": "Retained representative coordinate from existing place record; original extraction not recorded"
+    },
+    {
+      "placeId": "30000000-0000-4000-8000-000000000012",
+      "slug": "lingyin-temple",
+      "latitude": 30.2424012,
+      "longitude": 120.0976311,
+      "crs": "WGS84",
+      "source": "https://www.openstreetmap.org/way/195189679",
+      "sourceVersion": null,
+      "pointDerivation": "Retained representative coordinate from existing place record; original extraction not recorded"
+    },
+    {
+      "placeId": "30000000-0000-4000-8000-000000000013",
+      "slug": "hefang-street",
+      "latitude": 30.2425251,
+      "longitude": 120.1689743,
+      "crs": "WGS84",
+      "source": "https://www.openstreetmap.org/way/489075434",
+      "sourceVersion": null,
+      "pointDerivation": "Retained representative coordinate from existing place record; original extraction not recorded"
+    },
+    {
+      "placeId": "30000000-0000-4000-8000-000000000014",
+      "slug": "china-national-tea-museum",
+      "latitude": 30.2347538,
+      "longitude": 120.1155532,
+      "crs": "WGS84",
+      "source": "https://www.openstreetmap.org/way/161455677",
+      "sourceVersion": null,
+      "pointDerivation": "Retained representative coordinate from existing place record; original extraction not recorded"
+    },
+    {
+      "placeId": "30000000-0000-4000-8000-000000000015",
+      "slug": "xixi-wetland",
+      "latitude": 30.2673045,
+      "longitude": 120.0632592,
+      "crs": "WGS84",
+      "source": "https://www.openstreetmap.org/way/783223294",
+      "sourceVersion": null,
+      "pointDerivation": "Retained representative coordinate from existing place record; original extraction not recorded"
+    }
+  ]
+}
