@@ -1,0 +1,186 @@
+{
+  "datasetVersion": "suzhou-reference-points-v2",
+  "license": "ODbL-1.0",
+  "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "attribution": "© OpenStreetMap contributors",
+  "attributionUrl": "https://www.openstreetmap.org/copyright",
+  "scope": "OSM-derived Suzhou representative points and ordinary reference routing endpoints",
+  "records": [
+    {
+      "placeId": "30000000-0000-4000-8000-000000000006",
+      "slug": "humble-administrators-garden",
+      "latitude": 31.3263526,
+      "longitude": 120.6247123,
+      "crs": "WGS84",
+      "source": "https://www.openstreetmap.org/way/468359738",
+      "sourceVersion": null,
+      "pointDerivation": "Retained historical representative coordinate; original extraction not recorded"
+    },
+    {
+      "placeId": "30000000-0000-4000-8000-000000000007",
+      "slug": "suzhou-museum",
+      "latitude": 31.3252495,
+      "longitude": 120.6235687,
+      "crs": "WGS84",
+      "source": "https://www.openstreetmap.org/way/542534202",
+      "sourceVersion": null,
+      "pointDerivation": "Retained historical representative coordinate; original extraction not recorded"
+    },
+    {
+      "placeId": "30000000-0000-4000-8000-000000000008",
+      "slug": "pingjiang-road",
+      "latitude": 31.3149294,
+      "longitude": 120.6296912,
+      "crs": "WGS84",
+      "source": "https://www.openstreetmap.org/node/12104035258",
+      "sourceVersion": null,
+      "pointDerivation": "Retained historical representative coordinate; original extraction not recorded"
+    },
+    {
+      "placeId": "30000000-0000-4000-8000-000000000009",
+      "slug": "tiger-hill",
+      "latitude": 31.3375308,
+      "longitude": 120.5763902,
+      "crs": "WGS84",
+      "source": "https://www.openstreetmap.org/way/161416532",
+      "sourceVersion": null,
+      "pointDerivation": "Retained historical representative coordinate; original extraction not recorded"
+    },
+    {
+      "placeId": "30000000-0000-4000-8000-000000000010",
+      "slug": "lingering-garden",
+      "latitude": 31.3176166,
+      "longitude": 120.5879588,
+      "crs": "WGS84",
+      "source": "https://www.openstreetmap.org/way/420034522",
+      "sourceVersion": null,
+      "pointDerivation": "Retained historical representative coordinate; original extraction not recorded"
+    },
+    {
+      "placeId": "4314920a-8c6f-42e7-9c60-fe8e96ce826d",
+      "slug": "china-kunqu-opera-museum",
+      "latitude": 31.315197,
+      "longitude": 120.6315127,
+      "crs": "WGS84",
+      "source": "https://www.openstreetmap.org/node/4695225901/history/6",
+      "sourceVersion": 6,
+      "pointDerivation": "Original OSM node coordinate"
+    },
+    {
+      "placeId": "1da0aa91-aefc-4d8d-a213-2974dfeefd73",
+      "slug": "china-suzhou-pingtan-museum",
+      "latitude": 31.3148171,
+      "longitude": 120.6305874,
+      "crs": "WGS84",
+      "source": "https://www.openstreetmap.org/node/4701308089/history/5",
+      "sourceVersion": 5,
+      "pointDerivation": "Original OSM node coordinate"
+    },
+    {
+      "placeId": "6373b6bb-63b1-4e8d-99b9-14b80947cfbe",
+      "slug": "panmen-scenic-area",
+      "latitude": 31.290726,
+      "longitude": 120.61297,
+      "crs": "WGS84",
+      "source": "https://www.openstreetmap.org/way/128898272/history/16",
+      "sourceVersion": 16,
+      "pointDerivation": "Centroid of OSM Way v16 polygon in longitude/latitude order, rounded to six decimals"
+    },
+    {
+      "placeId": "76a4fcdb-4001-4287-a1b3-106496cb52fc",
+      "slug": "shantang-street",
+      "latitude": 31.3186816,
+      "longitude": 120.599114,
+      "crs": "WGS84",
+      "source": "https://www.openstreetmap.org/node/4742687421/history/2",
+      "sourceVersion": 2,
+      "pointDerivation": "Original OSM node coordinate"
+    },
+    {
+      "placeId": "92c793f5-d2bf-4a13-ba46-57610a722b46",
+      "slug": "jinji-lake",
+      "latitude": 31.319711,
+      "longitude": 120.677536,
+      "crs": "WGS84",
+      "source": "https://www.openstreetmap.org/way/541284143/history/12",
+      "sourceVersion": 12,
+      "pointDerivation": "Way node order; EPSG:4326 to EPSG:32651, planar polygon centroid, inverse to EPSG:4326, six decimals"
+    },
+    {
+      "placeId": "4a0d3947-395e-4ca0-b9a9-88f7bdba0ab4",
+      "slug": "tongli-ancient-town",
+      "latitude": 31.159398,
+      "longitude": 120.714382,
+      "crs": "WGS84",
+      "source": "https://www.openstreetmap.org/way/807940510/history/4",
+      "sourceVersion": 4,
+      "pointDerivation": "Way node order; EPSG:4326 to EPSG:32651, planar polygon centroid, inverse to EPSG:4326, six decimals"
+    },
+    {
+      "placeId": "9e852857-b40a-4b17-a446-df88ad4e1739",
+      "slug": "taihu-dongshan-forest-park",
+      "latitude": 31.090637,
+      "longitude": 120.4019829,
+      "crs": "WGS84",
+      "source": "https://www.openstreetmap.org/node/3504228028/history/2",
+      "sourceVersion": 2,
+      "pointDerivation": "Original OSM node coordinate",
+      "routingUse": {
+        "provider": "amap",
+        "modes": [
+          "walking",
+          "transit",
+          "driving"
+        ],
+        "roles": [
+          "origin",
+          "destination"
+        ],
+        "pointMeaning": "Yuhua core visitor area reference point for Taihu Dongshan Provincial Forest Park"
+      }
+    },
+    {
+      "placeId": "6373b6bb-63b1-4e8d-99b9-14b80947cfbe",
+      "slug": "panmen-scenic-area",
+      "latitude": 31.2913841,
+      "longitude": 120.6148977,
+      "crs": "WGS84",
+      "source": "https://www.openstreetmap.org/node/6419337477/history/1",
+      "sourceVersion": 1,
+      "pointDerivation": "Exact OSM node coordinate",
+      "routingUse": {
+        "provider": "amap",
+        "modes": [
+          "walking",
+          "transit"
+        ],
+        "roles": [
+          "origin",
+          "destination"
+        ],
+        "pointMeaning": "Historic main gate on the east side"
+      }
+    },
+    {
+      "placeId": "6373b6bb-63b1-4e8d-99b9-14b80947cfbe",
+      "slug": "panmen-scenic-area",
+      "latitude": 31.2918045,
+      "longitude": 120.6152369,
+      "crs": "WGS84",
+      "source": "https://www.openstreetmap.org/node/5866147693/history/1",
+      "sourceVersion": 1,
+      "pointDerivation": "Exact OSM node coordinate",
+      "routingUse": {
+        "provider": "amap",
+        "modes": [
+          "driving"
+        ],
+        "roles": [
+          "origin",
+          "destination"
+        ],
+        "pointMeaning": "Dongda Street roadside near East Gate parking"
+      }
+    }
+  ]
+}
